@@ -117,6 +117,8 @@ tinySA を USB でつなぐと、本体と同じ掃引をパソコンに表示�
 ## ライセンス
 MIT ライセンスです。[LICENSE](LICENSE) を見てください。
 
+exe に入っている部品（Python・pyserial・NumPy・Matplotlib など）の著作権表示とライセンスは [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) にあります。
+
 ## ファイル
 - `tinysa_simple.py` … 画面（グラフ・マーカー・設定・保存）
 - `tinysa_device.py` … tinySA との通信（USB シリアル）

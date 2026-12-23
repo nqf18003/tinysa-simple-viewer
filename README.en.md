@@ -121,6 +121,8 @@ This is an unofficial, personal project. It is not affiliated with or endorsed b
 ## License
 MIT License. See [LICENSE](LICENSE).
 
+Copyright notices and licenses of the components included in the exe (Python, pyserial, NumPy, Matplotlib, etc.) are in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+
 ## Files
 - `tinysa_simple.py` — the window (graph, markers, settings, saving)
 - `tinysa_device.py` — communication with the tinySA (USB serial)
